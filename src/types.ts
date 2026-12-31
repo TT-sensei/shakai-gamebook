@@ -152,7 +152,7 @@ export type StatKey =
   | EnvironmentStatKey
   | TradeStatKey;
 
-export type GuideId = 'kai' | 'nami' | 'sora' | 'riku' | 'tsuki';
+export type GuideId = 'kai' | 'saku' | 'nami' | 'sora' | 'riku' | 'tsuki';
 export type KaitoMood = 'neutral' | 'happy' | 'thinking' | 'worried';
 
 export interface GuideInfo {

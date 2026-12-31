@@ -33,6 +33,7 @@ export const MODE_CONFIG: GameModeConfig = {
     guides: [
       { id: 'riku', name: 'りく' },
       { id: 'sora', name: 'そら' },
+      { id: 'saku', name: 'さく' },
     ],
     statOrder: ENVIRONMENT_STAT_ORDER,
     statMeta: ENVIRONMENT_STAT_META,
