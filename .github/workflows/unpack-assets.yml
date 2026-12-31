@@ -1,0 +1,21 @@
+name: unpack-assets
+on:
+  push:
+    paths: ['assets.zip']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and clean old version
+        run: |
+          unzip -oq assets.zip
+          rm -f assets.zip bosai.html jidosha-zukuri.html kome-zukuri.html news-zukuri.html suisan.html unyu-zukuri.html
+          rm -rf css data js assets/title-jidosha.webp assets/title-suisan.webp .github/workflows/unpack-assets.yml
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "社会科ゲームブック全9編へ置き換え（場面絵・ナビキャラ）" || exit 0
+          git push
