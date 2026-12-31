@@ -120,7 +120,7 @@ export const TRADE_MAIN_SCENES: SceneData[] = [
           '燃料、食べ物、機械の部品など、たくさんの品物が世界中から来ていることが分かりました。',
         point: '日本の暮らしと産業は、外国との貿易で支えられています。',
         trivia:
-          '輸出で一番多い品物は自動車です。輸入では、石油などの燃料が目立ちます。',
+          '輸出額では自動車が大きな割合を占めます。輸入では、石油などの燃料が目立ちます。',
         deltas: { worldLink: 1, goods: 1 },
       },
       {
@@ -150,7 +150,7 @@ export const TRADE_MAIN_SCENES: SceneData[] = [
     image: 'assets/books/trade/trade_port_breakfast.webp',
     material: {
       heading: '［資料］食べ物の自給率：',
-      text: '米は約95％／小麦は約16％／大豆は約7％／食べ物全体（カロリー）では4割弱',
+      text: 'カロリーベース・令和6年度で、米は約99％／小麦は約16％／大豆は約24％／食べ物全体は約38％',
       diagramType: 'trade_food_self_sufficiency',
     },
     choices: [
@@ -513,8 +513,8 @@ export const TRADE_RANDOM_EVENTS: SceneData[] = [
         id: 1,
         label: '輸入先や品物を見直して、値上がりを抑える',
         result:
-          '値上がりは小さくてすみ、輸出する品物は外国で安くなって売れました。',
-        point: '円安では輸入品が高くなり、輸出品は売れやすくなります。',
+          '輸入品の値上がりを抑える工夫を進めました。円安は輸出品の価格競争力を高めることがありますが、原材料の輸入費用が増える場合もあります。',
+        point: '円安では輸入品が高くなり、輸出品の価格競争力が高まることがあります。',
         deltas: { priceStability: 1, jobs: 1 },
       },
       {

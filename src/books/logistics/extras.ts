@@ -84,7 +84,7 @@ export const REVIEW_QUIZ: ReviewQuizQuestion[] = [
     },
     {
       id: 'log_q3',
-      question: '重くて大量の荷物を遠くまで安く運ぶのがとく意な輸送方法はどれでしょう？',
+      question: '重くて大量の荷物を遠くまで、比較的少ない費用で運びやすい輸送方法はどれでしょう？',
       choices: [
         '飛行機',
         '小型トラック',

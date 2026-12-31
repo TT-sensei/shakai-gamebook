@@ -85,7 +85,7 @@ export const CAR_STAGE_ICONS: Record<CarStageId, string> = {
 
 export const CAR_STAGE_SUBTITLES: Record<CarStageId, string> = {
   planning: 'どんなクルマをつくるか、材料や部品の計画を立てよう！',
-  press: '大きな鋼板からドアや車体の部品を打ち抜こう！',
+  press: '鋼板に大きな力を加えて、ドアや車体の部品の形に成形しよう！',
   welding: 'プレスした部品をつなぎ合わせて、車体の形にしよう！',
   painting: 'さびを防いで美しく仕上げる塗装工程に進もう！',
   assembly: '人と機械の力を合わせて、たくさんの部品を組み立てよう！',
@@ -197,7 +197,7 @@ export const CAR_MAIN_SCENES: SceneData[] = [
         result: 'それぞれの得意な技術を生かして、部品づくりを分担しました。',
         point:
           '一社だけですべてをつくるのではなく、多くの会社が協力して自動車を支えています。',
-        trivia: '一台のクルマには、およそ3万点もの部品が使われています。',
+        trivia: '一台のクルマには、車種や数え方によって異なりますが、数万点の部品が使われることがあります。',
         deltas: { cooperation: 1, efficiency: 1 },
       },
       {
@@ -234,7 +234,7 @@ export const CAR_MAIN_SCENES: SceneData[] = [
           '材料の使い方を工夫し、余った部分も再利用できるようにしました。',
         point: 'プレスでは材料をむだなく使う工夫も行われています。',
         trivia:
-          'プレスでは、大きな鋼板からドアやボンネットの形を一度に打ち抜きます。',
+          'プレスでは、鋼板に大きな力を加えて、ドアやボンネットなど部品の形に成形します。',
         deltas: { environment: 1, efficiency: 1 },
       },
       {

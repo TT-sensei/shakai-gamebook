@@ -229,7 +229,7 @@ export const LOGISTICS_MAIN_SCENES: SceneData[] = [
     image: 'assets/books/logistics/log_method_compare.webp',
     material: {
       heading: '［資料］輸送方法の特徴：',
-      text: 'トラック＝集荷・配達が得意。細かい場所へ届く＝長距離・大量は苦手／鉄道＝大量の荷物を遠くへ運べる＝駅までの運び直しが要る／船＝大量の荷物を遠くへ、安く運べる＝時間がかかる／飛行機＝とても速い＝費用が高く、量も限られる',
+      text: 'トラック＝集荷・配達が得意。細かい場所へ届く＝長距離・大量は苦手／鉄道＝大量の荷物を遠くへ運べる＝駅までの運び直しが要る／船＝大量の荷物を遠くへ、比較的少ない費用で運びやすい＝時間がかかる／飛行機＝とても速い＝費用が高く、量も限られる',
       diagramType: 'log_methods',
     },
     choices: [

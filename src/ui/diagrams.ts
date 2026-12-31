@@ -70,7 +70,7 @@ export function renderMaterialCardHtml(material: MaterialData): string {
             <div class="wday wday-rain"><span>あさって</span><strong>🌧️</strong><em>雨の予報</em></div>
           </div>
           <div class="rice-ripe-box">
-            <div class="rice-ripe-label">🌾 稲穂の色づき：<strong>約85% 黄金色</strong></div>
+            <div class="rice-ripe-label">🌾 籾の黄化：<strong>85〜90%程度</strong></div>
             <div class="rice-ripe-track"><div class="rice-ripe-fill" style="width: 85%"></div></div>
           </div>
         </div>
@@ -156,7 +156,7 @@ export function renderMaterialCardHtml(material: MaterialData): string {
       return wrap(`
         ${material.text ? `<p class="material-text">${material.text}</p>` : ''}
         <div class="mat-grid-3">
-          <div class="mat-box"><strong>🔩 部品メーカー</strong><span>エンジン・ブレーキ・シートなど約3万点</span></div>
+          <div class="mat-box"><strong>🔩 部品メーカー</strong><span>エンジン・ブレーキ・シートなど数万点</span></div>
           <div class="mat-box"><strong>🚚 ジャストインタイム</strong><span>必要な部品を必要な時刻に工場へ届ける</span></div>
           <div class="mat-box"><strong>🏭 組立工場</strong><span>関連工場が近くに集まり協力して完成</span></div>
         </div>
@@ -287,7 +287,7 @@ export function renderMaterialCardHtml(material: MaterialData): string {
           <tbody>
             <tr><td><strong>🚚 トラック</strong></td><td>速い</td><td>少〜中</td><td>玄関先・お店まで直接届ける</td></tr>
             <tr><td><strong>🚆 鉄道</strong></td><td>中〜速</td><td>多い</td><td>時刻が正確・CO2が少ない</td></tr>
-            <tr><td><strong>🚢 船</strong></td><td>ゆっくり</td><td>とても多い</td><td>重く大量の荷物を安く運ぶ</td></tr>
+            <tr><td><strong>🚢 船</strong></td><td>ゆっくり</td><td>とても多い</td><td>重く大量の荷物を比較的少ない費用で運びやすい</td></tr>
             <tr><td><strong>✈️ 飛行機</strong></td><td>いちばん速い</td><td>少ない</td><td>急ぎの品・高価な精密機器</td></tr>
           </tbody>
         </table>
@@ -551,7 +551,7 @@ export function renderMaterialCardHtml(material: MaterialData): string {
         <div class="mat-grid-3">
           <div class="mat-box"><strong>🌧️ 雨をやさしく受ける</strong><span>葉と枝が雨の勢いをやわらげる</span></div>
           <div class="mat-box mat-box-accent"><strong>🧽 土が水をたくわえる</strong><span>落ち葉と根が作るふかふかの土</span></div>
-          <div class="mat-box"><strong>🏞️ 川と海を守る</strong><span>少しずつきれいな水を流し洪水を防ぐ</span></div>
+          <div class="mat-box"><strong>🏞️ 川と海を守る</strong><span>少しずつ水を流し、洪水の被害を小さくする</span></div>
         </div>
       `);
 
@@ -618,14 +618,14 @@ export function renderMaterialCardHtml(material: MaterialData): string {
         ${material.text ? `<p class="material-text">${material.text}</p>` : ''}
         <div class="wd-chart" aria-label="日本の食べ物の自給率">
           <div class="wd-col">
-            <div class="wd-bar-wrap"><div class="wd-bar wd-bar-green" style="height: 95%"></div></div>
+            <div class="wd-bar-wrap"><div class="wd-bar wd-bar-green" style="height: 99%"></div></div>
             <span class="wd-lbl">米</span>
-            <span class="wd-sub">約95％</span>
+            <span class="wd-sub">約99％</span>
           </div>
           <div class="wd-col">
             <div class="wd-bar-wrap"><div class="wd-bar" style="height: 38%"></div></div>
             <span class="wd-lbl">全体</span>
-            <span class="wd-sub">4割弱</span>
+            <span class="wd-sub">約38％</span>
           </div>
           <div class="wd-col">
             <div class="wd-bar-wrap"><div class="wd-bar wd-bar-amber" style="height: 16%"></div></div>
@@ -633,9 +633,9 @@ export function renderMaterialCardHtml(material: MaterialData): string {
             <span class="wd-sub">約16％</span>
           </div>
           <div class="wd-col">
-            <div class="wd-bar-wrap"><div class="wd-bar wd-bar-amber" style="height: 7%"></div></div>
+            <div class="wd-bar-wrap"><div class="wd-bar wd-bar-amber" style="height: 24%"></div></div>
             <span class="wd-lbl">大豆</span>
-            <span class="wd-sub">約7％</span>
+            <span class="wd-sub">約24％</span>
           </div>
         </div>
       `);

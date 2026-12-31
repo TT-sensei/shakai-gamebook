@@ -33,7 +33,7 @@ export const UNIT_STUDY_SUMMARY: UnitStudySummary = {
     keywords: [
       { term: '人工林と天然林', meaning: 'スギやヒノキなど人が植えた森が人工林、自然の力で育った森が天然林。' },
       { term: '間伐（かんばつ）', meaning: 'こみ合った木を一部切って森に日光を入れ、残った木を太く丈夫に育てる作業。' },
-      { term: '緑のダム', meaning: '森のふかふかの土が雨水を吸い込んでたくわえ、洪水や渇水を防ぐはたらき。' },
+      { term: '緑のダム', meaning: '森の土が雨水を吸い込み、川へ流れ出る量や速さを調整して、洪水を緩和するはたらき（大雨では限界があります）。' },
       { term: '木材自給率', meaning: '国内で使われる木材のうち、日本で生産された国産材が占める割合。' },
       { term: '再造林', meaning: '木を切って使ったあとの山に再び苗木を植え、次の世代の森を育て始めること。' },
     ],
@@ -78,7 +78,7 @@ export const REVIEW_QUIZ: ReviewQuizQuestion[] = [
       ],
       correctIndex: 0,
       explanation:
-        '「間伐」をすると森に光が差しこみ、残った木の根がしっかり張って土砂くずれに強い森になります。',
+        '「間伐」をすると森に光が差しこみ、下草が育ちやすくなります。下草や落ち葉が地面を覆うことで、雨による土の流出を抑える働きがあります。',
       image: 'assets/books/forestry/for_grow_thinning.webp',
     },
     {

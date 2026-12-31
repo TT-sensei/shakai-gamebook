@@ -104,7 +104,7 @@ export const MAIN_SCENES: SceneData[] = [
     image: 'assets/books/rice/spring_start.webp',
     material: {
       heading: '［資料］この土地の自然：',
-      text: '地形＝平らな土地が広がっている／水＝雪どけ水が、川や用水路を流れる／気温＝昼は暑く、夜は涼しい（昼と夜の気温の差が大きいと、おいしい米が育ちます。）',
+      text: '地形＝平らな土地が広がっている／水＝雪どけ水が、川や用水路を流れる／気温＝昼は暑く、夜は涼しい（昼夜の気温差も、米の育ちに関係する条件の一つです。）',
       diagramType: 'land',
     },
     choices: [
@@ -351,7 +351,7 @@ export const MAIN_SCENES: SceneData[] = [
         result: '天候の良いタイミングで、質の良い収穫を行うことができました。',
         point: '複数の情報を見て判断することで、良い結果につながりやすくなります。',
         trivia:
-          '稲穂のおよそ85%が黄金色になったころが、刈り取りの目安とされています。',
+          '籾（もみ）の85〜90%程度が黄化したころが、刈り取りの目安とされています。',
         deltas: { growth: 1, quality: 1 },
       },
       {
