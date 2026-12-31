@@ -607,10 +607,6 @@
 
             <div class="title-kai-compact">
               <img class="title-group" src="assets/group-walk-smile.webp" alt="ナビキャラ6人" />
-              <div class="kai-bubble title-bubble-compact">
-                <span class="kai-name">ナビキャラ6人</span>
-                <p>${t.speech}</p>
-              </div>
             </div>
           </div>
 

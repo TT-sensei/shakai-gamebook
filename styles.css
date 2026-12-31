@@ -4724,3 +4724,11 @@ body.mode-trade .choice-btn.choice-pressed .choice-num {
 .title-kai-mini{width:150px!important;height:150px!important;object-fit:contain!important}
 .kai-portrait{max-width:150px!important;max-height:150px!important;object-fit:contain!important}
 .title-group{width:min(420px,90%)!important;height:auto!important;object-fit:contain!important}
+
+/* TT-sensei: スタート画面は場面絵を大きく、1ページに無理に収めない */
+.title-screen-select{height:auto!important;min-height:100dvh;overflow:visible!important}
+.title-select-shell{height:auto!important;max-height:none!important;overflow:visible!important}
+.mode-cards-grid{grid-template-columns:repeat(3,1fr)!important;flex:none!important}
+.mode-card-hero{height:230px!important}
+@media (max-width:900px){.mode-cards-grid{grid-template-columns:repeat(2,1fr)!important}.mode-card-hero{height:200px!important}}
+@media (max-width:560px){.mode-cards-grid{grid-template-columns:1fr!important}.mode-card-hero{height:210px!important}}
