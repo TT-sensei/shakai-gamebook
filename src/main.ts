@@ -1246,7 +1246,6 @@ class SocialStudiesGamebook {
                 ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
               </div>
               <div class="kai-bubble kai-bubble-pop">
-                <span class="kai-name">ナビキャラ6人</span>
                 <p>${kai.speech}</p>
               </div>
             </div>
@@ -1485,7 +1484,6 @@ class SocialStudiesGamebook {
                   ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${kai.speech}</p>
                 </div>
               </div>
@@ -1662,7 +1660,6 @@ class SocialStudiesGamebook {
                     <span class="kai-emote" aria-hidden="true">${guideEmote}</span>
                   </div>
                   <div class="kai-bubble">
-                    <span class="kai-name">${guide.name}</span>
                     <p>${guideSpeech}</p>
                   </div>
                 </div>
@@ -1828,7 +1825,6 @@ class SocialStudiesGamebook {
                 <span class="kai-emote" aria-hidden="true">${guideEmote}</span>
               </div>
               <div class="kai-bubble kai-bubble-pop">
-                <span class="kai-name">${guide.name}</span>
                 <p>${guideSpeech}</p>
               </div>
             </div>
@@ -1916,7 +1912,6 @@ class SocialStudiesGamebook {
                   ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${kai.speech}</p>
                 </div>
               </div>
