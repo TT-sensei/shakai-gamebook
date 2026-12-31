@@ -4732,3 +4732,4 @@ body.mode-trade .choice-btn.choice-pressed .choice-num {
 .mode-card-hero{height:230px!important}
 @media (max-width:900px){.mode-cards-grid{grid-template-columns:repeat(2,1fr)!important}.mode-card-hero{height:200px!important}}
 @media (max-width:560px){.mode-cards-grid{grid-template-columns:1fr!important}.mode-card-hero{height:210px!important}}
+body:has(.title-screen-select){overflow-y:auto!important;height:auto!important}
