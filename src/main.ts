@@ -108,6 +108,11 @@ class SocialStudiesGamebook {
     this.bindGlobalEvents();
     this.registerGameHandle();
     this.render();
+    const modeParam = new URLSearchParams(window.location.search).get('mode');
+    const validModes: GameModeId[] = ['rice','car','news','logistics','disaster','fishery','forestry','environment','trade'];
+    if (modeParam && validModes.includes(modeParam as GameModeId)) {
+      this.startNewGame(modeParam as GameModeId);
+    }
   }
 
   private getConfig(modeId: GameModeId = this.gameMode): GameModeConfig {
