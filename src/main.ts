@@ -1075,9 +1075,9 @@ class SocialStudiesGamebook {
             </div>
 
             <div class="title-kai-compact">
-              <img class="title-kai-mini" src="${this.renderGuideImg(kai.guide.id, kai.mood)}" alt="案内役 ${kai.guide.name}" />
+              <img class="title-group" src="assets/group-walk-smile.webp" alt="ナビキャラ6人" />
               <div class="kai-bubble title-bubble-compact">
-                <span class="kai-name">${kai.guide.name}</span>
+                <span class="kai-name">ナビキャラ6人</span>
                 <p>${kai.speech}</p>
               </div>
             </div>
@@ -1250,7 +1250,7 @@ class SocialStudiesGamebook {
                 ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
               </div>
               <div class="kai-bubble kai-bubble-pop">
-                <span class="kai-name">${kai.guide.name}</span>
+                <span class="kai-name">ナビキャラ6人</span>
                 <p>${kai.speech}</p>
               </div>
             </div>
@@ -1489,7 +1489,7 @@ class SocialStudiesGamebook {
                   ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">${kai.guide.name}</span>
+                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${kai.speech}</p>
                 </div>
               </div>
@@ -1920,7 +1920,7 @@ class SocialStudiesGamebook {
                   ${kai.emote ? `<span class="kai-emote" aria-hidden="true">${kai.emote}</span>` : ''}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">${kai.guide.name}</span>
+                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${kai.speech}</p>
                 </div>
               </div>

@@ -606,9 +606,9 @@
             </div>
 
             <div class="title-kai-compact">
-              <img class="title-kai-mini" src="${this.renderGuideImg(t.guide.id,t.mood)}" alt="案内役 ${t.guide.name}" />
+              <img class="title-group" src="assets/group-walk-smile.webp" alt="ナビキャラ6人" />
               <div class="kai-bubble title-bubble-compact">
-                <span class="kai-name">${t.guide.name}</span>
+                <span class="kai-name">ナビキャラ6人</span>
                 <p>${t.speech}</p>
               </div>
             </div>
@@ -693,7 +693,7 @@
                 ${s.emote?`<span class="kai-emote" aria-hidden="true">${s.emote}</span>`:""}
               </div>
               <div class="kai-bubble kai-bubble-pop">
-                <span class="kai-name">${s.guide.name}</span>
+                <span class="kai-name">ナビキャラ6人</span>
                 <p>${s.speech}</p>
               </div>
             </div>
@@ -824,7 +824,7 @@
                   ${t.emote?`<span class="kai-emote" aria-hidden="true">${t.emote}</span>`:""}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">${t.guide.name}</span>
+                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${t.speech}</p>
                 </div>
               </div>
@@ -1032,7 +1032,7 @@
                   ${t.emote?`<span class="kai-emote" aria-hidden="true">${t.emote}</span>`:""}
                 </div>
                 <div class="kai-bubble">
-                  <span class="kai-name">${t.guide.name}</span>
+                  <span class="kai-name">ナビキャラ6人</span>
                   <p>${t.speech}</p>
                 </div>
               </div>

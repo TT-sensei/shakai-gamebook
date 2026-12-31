@@ -4723,3 +4723,4 @@ body.mode-trade .choice-btn.choice-pressed .choice-num {
 /* TT-sensei: ナビキャラ表情画像の大きさ調整 */
 .title-kai-mini{width:150px!important;height:150px!important;object-fit:contain!important}
 .kai-portrait{max-width:150px!important;max-height:150px!important;object-fit:contain!important}
+.title-group{width:min(420px,90%)!important;height:auto!important;object-fit:contain!important}
